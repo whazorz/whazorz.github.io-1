@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smolder Your Own Design &mdash; Whazorz Studio Interview</title>
+  <meta name="description" content="Fullscreen 5-page design interview by Whazorz Graphics — map visual gravity, movement emotion, and structural anatomy for whazorz.design@gmail.com." />
+  <link rel="icon" href="logo.png" type="image/png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css?v=34" />
+</head>
+<body class="request-fullscreen-page">
+
+  <div class="site-bg-scene" aria-hidden="true"></div>
+  <div class="site-mist-layer" aria-hidden="true"></div>
+
+  <div class="fs-studio-shell" id="fs-studio-shell">
+    <!-- Top Pinned Fullscreen HUD -->
+    <header class="fs-topbar">
+      <div class="fs-brand">
+        <a href="index.html" class="hero-btn fs-back-link">&larr; Portfolio</a>
+        <div class="fs-title-lockup">
+          <img src="logo.png" alt="Whazorz Graphics" class="fs-logo" />
+          <div>
+            <span class="eyebrow fs-eyebrow">SMOLDER YOUR OWN DESIGN</span>
+            <strong class="fs-mode-title" id="wizard-page-badge">Page 01 / 05 &middot; Identity</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="fs-telemetry" aria-label="Live brief telemetry">
+        <span class="budget-readout" id="live-flow-badge">Flow: Open</span>
+        <span class="budget-readout" id="live-approach-badge">Approach: Direct</span>
+        <span class="budget-readout" id="live-budget-badge">Budget: €25 – €50</span>
+      </div>
+    </header>
+
+    <!-- Fullscreen Centered Paged Interview Stage -->
+    <main class="fs-stage">
+      <form id="contact-form" class="fs-wizard-form" action="mailto:whazorz.design@gmail.com" method="post" enctype="text/plain" novalidate>
+
+        <!-- PAGE 1: Identity & Direct vs Abstract -->
+        <section class="wizard-page fs-page is-active" data-form-page="1" aria-labelledby="fs-heading-1">
+          <div class="fs-slide-header">
+            <span class="eyebrow">PAGE 01 &middot; SIGNAL &amp; APPROACH</span>
+            <h1 id="fs-heading-1">Who Is Entering the Darkroom?</h1>
+            <p class="wizard-question-intro">
+              Skip filling out cold blank message forms. Introduce yourself below and choose whether our collaboration moves by explicit specifications or raw abstract exploration.
+            </p>
+          </div>
+
+          <div class="fs-panel-surface fs-narrow-panel">
+            <div class="field-row">
+              <div class="field">
+                <label for="client-name">Your Name / Studio Alias</label>
+                <input type="text" id="client-name" name="name" required placeholder="Studio or Artist Name" autocomplete="name" />
+              </div>
+              <div class="field">
+                <label for="client-email">Reply Email</label>
+                <input type="email" id="client-email" name="email" required placeholder="you@example.com" autocomplete="email" />
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="label-split">
+                <label>How Do You Want to Create?</label>
+                <span class="helper-hint" id="direction-hint">Clear requirements, exact specs &amp; straightforward brief</span>
+              </div>
+              <div class="pill-group approach-pills" id="direction-pills" role="radiogroup" aria-label="Direct with You, In Abstract, or Artist's Choice">
+                <button type="button" class="choice-pill approach-pill active" role="radio" aria-checked="true" data-direction="Direct with You">
+                  <span class="approach-title">Be Direct with You</span>
+                  <span class="approach-desc">Clear requirements, exact layout priorities &amp; straightforward brief</span>
+                </button>
+                <button type="button" class="choice-pill approach-pill" role="radio" aria-checked="false" data-direction="In Abstract">
+                  <span class="approach-title">In Abstract</span>
+                  <span class="approach-desc">Open emotion, raw atmosphere &amp; interpretive artistic freedom</span>
+                </button>
+                <button type="button" class="choice-pill approach-pill artist-choice-pill" role="radio" aria-checked="false" data-direction="Artist's Choice">
+                  <span class="approach-title">Artist's Choice &mdash; Let Whazorz Decide</span>
+                  <span class="approach-desc">Leave collaboration style open: Whazorz balances structure and abstraction automatically</span>
+                </button>
+              </div>
+              <input type="hidden" id="brief-direction" name="approach" value="Direct with You" />
+            </div>
+          </div>
+        </section>
+
+        <!-- PAGE 2: Fullscreen Picture Style & Named Design Flow -->
+        <section class="wizard-page fs-page" data-form-page="2" aria-labelledby="fs-heading-2" hidden>
+          <div class="fs-slide-header fs-slide-header-split">
+            <div>
+              <span class="eyebrow">PAGE 02 &middot; VISUAL FLOW GRAVITY</span>
+              <h1 id="fs-heading-2">Choose the Picture Style That Moves You</h1>
+              <p class="wizard-question-intro">
+                Select a signature portfolio visual below, let Whazorz curate the flow, or name the sensation manually.
+              </p>
+            </div>
+            <div class="fs-custom-flow-box">
+              <div class="selected-style-chip" id="selected-style-chip" hidden>
+                <img id="selected-style-img" src="" alt="" />
+                <div class="selected-style-info">
+                  <strong id="selected-style-name"></strong>
+                  <span id="selected-style-move"></span>
+                </div>
+                <button type="button" class="clear-style-btn" id="clear-style-btn" aria-label="Remove selected picture style">Clear &times;</button>
+              </div>
+              <input type="text" id="design-flow" name="design_flow" placeholder="Select a picture card, choose for artist, or type flow" aria-label="Design flow name" />
+              <input type="hidden" id="selected-style-file" name="style_reference_file" value="" />
+            </div>
+          </div>
+
+          <div class="fs-panel-surface fs-flow-panel">
+            <button type="button" class="choice-pill artist-choice-pill fs-flow-artist-btn" id="flow-artist-btn" aria-pressed="false">
+              <span class="approach-title">Artist's Choice &mdash; Let Whazorz Curate Visual Flow</span>
+              <span class="approach-desc">Skip picking a reference picture; Whazorz selects the atmosphere &amp; visual flow</span>
+            </button>
+            <div class="style-flow-grid fs-style-grid" id="style-flow-grid" role="group" aria-label="Choose picture style for design flow"></div>
+          </div>
+        </section>
+
+        <!-- PAGE 3: Emotional / Movement Interview -->
+        <section class="wizard-page fs-page" data-form-page="3" aria-labelledby="fs-heading-3" hidden>
+          <div class="fs-slide-header">
+            <span class="eyebrow">PAGE 03 &middot; MOVEMENT INTERVIEW</span>
+            <h1 id="fs-heading-3">What Should Move People at First Glance?</h1>
+            <p class="wizard-question-intro">
+              Answer by instinct &mdash; no direct essay needed. Your emotional coordinates automatically guide composition weight and rhythm.
+            </p>
+          </div>
+
+          <div class="fs-two-col">
+            <div class="fs-panel-surface">
+              <div class="field">
+                <div class="label-split">
+                  <label>First 0.5s Strike &mdash; Immediate Gut Reaction</label>
+                  <span class="helper-hint" id="impulse-hint">Heavy silence, dark air &amp; stark minimal poise</span>
+                </div>
+                <div class="pill-group impulse-pills" id="move-impulse-pills" role="radiogroup" aria-label="First visual strike">
+                  <button type="button" class="choice-pill interview-card active" role="radio" aria-checked="true" data-impulse="Magnetic Stillness" data-desc="Heavy silence, dark air &amp; stark minimal poise">
+                    <span class="approach-title">Magnetic Stillness</span>
+                    <span class="approach-desc">Calm gravity that locks eyes in place</span>
+                  </button>
+                  <button type="button" class="choice-pill interview-card" role="radio" aria-checked="false" data-impulse="Kinetic Impact" data-desc="Sharp diagonal rupture, velocity &amp; immediate adrenaline">
+                    <span class="approach-title">Kinetic Impact</span>
+                    <span class="approach-desc">Sudden motion, razor cuts &amp; urgency</span>
+                  </button>
+                  <button type="button" class="choice-pill interview-card" role="radio" aria-checked="false" data-impulse="Hypnotic Depth" data-desc="Layered wireframe space pulling viewers inward">
+                    <span class="approach-title">Hypnotic Depth</span>
+                    <span class="approach-desc">Trance geometry, grid layers &amp; obsession</span>
+                  </button>
+                  <button type="button" class="choice-pill interview-card" role="radio" aria-checked="false" data-impulse="Raw Subculture Grit" data-desc="Scarred ink grain, nocturnal contrast &amp; unfiltered attitude">
+                    <span class="approach-title">Raw Subculture Grit</span>
+                    <span class="approach-desc">Distressed noise, underground defiance</span>
+                  </button>
+                  <button type="button" class="choice-pill interview-card artist-choice-pill" role="radio" aria-checked="false" data-impulse="Artist's Choice" data-desc="Whazorz chooses the visceral opening impact based on your brief">
+                    <span class="approach-title">Artist's Choice &mdash; Whazorz Chooses First Strike</span>
+                    <span class="approach-desc">Open opening sensation &mdash; Whazorz selects the immediate viewer trigger</span>
+                  </button>
+                </div>
+                <input type="hidden" id="move-impulse-input" name="move_impulse" value="Magnetic Stillness" />
+              </div>
+
+              <div class="field">
+                <label for="sensory-seed">Optional Spark (Track, Weather, Memory &mdash; or Leave Open for Artist)</label>
+                <input type="text" id="sensory-seed" name="sensory_seed" placeholder="e.g. cold chrome midnight, sub bass through fog — or leave blank for Whazorz" />
+              </div>
+            </div>
+
+            <div class="fs-panel-surface">
+              <div class="field">
+                <div class="label-split">
+                  <label>Composition Pacing &amp; Cadence</label>
+                  <span class="helper-hint" id="rhythm-hint">Builds subtly and lingers beneath the skin</span>
+                </div>
+                <div class="pill-group fs-rhythm-grid" id="move-rhythm-pills" role="radiogroup" aria-label="Movement rhythm">
+                  <button type="button" class="choice-pill active" role="radio" aria-checked="true" data-rhythm="Slow Smolder" data-desc="Builds subtly and lingers beneath the skin">Slow Smolder</button>
+                  <button type="button" class="choice-pill" role="radio" aria-checked="false" data-rhythm="Sudden Flash" data-desc="Explodes cleanly on immediate contact">Sudden Flash</button>
+                  <button type="button" class="choice-pill" role="radio" aria-checked="false" data-rhythm="Fluid Surge" data-desc="Sweeping organic S-flow wave momentum">Fluid Surge</button>
+                  <button type="button" class="choice-pill" role="radio" aria-checked="false" data-rhythm="Locked Strobe" data-desc="Architectural beat and repeating grid tension">Locked Strobe</button>
+                  <button type="button" class="choice-pill artist-choice-pill" role="radio" aria-checked="false" data-rhythm="Artist's Choice" data-desc="Whazorz calibrates the composition tempo &amp; visual cadence">Artist's Choice &mdash; Let Whazorz Pace Cadence</button>
+                </div>
+                <input type="hidden" id="move-rhythm-input" name="move_rhythm" value="Slow Smolder" />
+              </div>
+
+              <div class="field">
+                <div class="label-split">
+                  <label for="move-intensity">Psychological Force Level</label>
+                  <span class="helper-hint" id="intensity-readout">65% &middot; Charged Smolder</span>
+                </div>
+                <div class="intensity-control fs-intensity-box" id="intensity-control-box">
+                  <input type="range" id="move-intensity" name="move_intensity" min="15" max="100" step="5" value="65" aria-label="Movement intensity percentage" />
+                  <div class="intensity-scale" aria-hidden="true">
+                    <span>Whisper Restraint</span>
+                    <span>Balanced Tension</span>
+                    <span>Full Shockwave</span>
+                  </div>
+                  <button type="button" class="choice-pill artist-choice-pill fs-intensity-artist-btn" id="intensity-artist-btn" aria-pressed="false">
+                    Artist's Choice &mdash; Let Whazorz Calibrate Force Level
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PAGE 4: Anatomical Execution, Material & Budget -->
+        <section class="wizard-page fs-page" data-form-page="4" aria-labelledby="fs-heading-4" hidden>
+          <div class="fs-slide-header">
+            <span class="eyebrow">PAGE 04 &middot; ANATOMY &amp; SCOPE</span>
+            <h1 id="fs-heading-4">Lock the Visual Anatomy &amp; Format</h1>
+            <p class="wizard-question-intro">
+              Translate your movement profile into physical materials, focal lead, format, and budget &mdash; or leave any setting to Artist's Choice.
+            </p>
+          </div>
+
+          <div class="fs-two-col">
+            <div class="fs-panel-surface">
+              <div class="field">
+                <div class="label-split">
+                  <label>Anatomical Surface &amp; Material (Pick up to 2 or Artist)</label>
+                  <span class="helper-hint" id="materials-hint">Selected: Liquid Chrome Metal + Smoke &amp; Glow Haze</span>
+                </div>
+                <div class="pill-group" id="anatomy-materials" role="group" aria-label="Dominant visual materials">
+                  <button type="button" class="choice-pill active" data-material="Liquid Chrome Metal">Liquid Chrome</button>
+                  <button type="button" class="choice-pill active" data-material="Smoke &amp; Glow Haze">Smoke &amp; Glow Haze</button>
+                  <button type="button" class="choice-pill" data-material="Gritty Ink &amp; Film Grain">Gritty Film Grain</button>
+                  <button type="button" class="choice-pill" data-material="3D Wireframe Grid">3D Wireframe Grid</button>
+                  <button type="button" class="choice-pill" data-material="Razor Minimal Geometry">Razor Geometry</button>
+                  <button type="button" class="choice-pill artist-choice-pill" data-material="Artist's Choice">Artist's Choice (Whazorz Chooses Surface &amp; Materials)</button>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>What Leads the Eye? (Focal Priority)</label>
+                <div class="pill-group" id="anatomy-hierarchy" role="radiogroup" aria-label="Focal centerpiece lead">
+                  <button type="button" class="choice-pill active" role="radio" aria-checked="true" data-lead="Type Anchors Frame">Type Anchors Frame</button>
+                  <button type="button" class="choice-pill" role="radio" aria-checked="false" data-lead="Emblem / Sigil Core">Emblem / Sigil Core</button>
+                  <button type="button" class="choice-pill" role="radio" aria-checked="false" data-lead="Atmosphere &amp; Space First">Atmosphere First</button>
+                  <button type="button" class="choice-pill artist-choice-pill" role="radio" aria-checked="false" data-lead="Artist's Choice">Artist's Choice (Whazorz Decides Focal Lead)</button>
+                </div>
+                <input type="hidden" id="anatomy-lead-input" name="anatomy_lead" value="Type Anchors Frame" />
+              </div>
+
+              <div class="field">
+                <label for="project-brief">Exact Text, Dates or Reference Links (Optional &mdash; or Leave Open for Artist)</label>
+                <textarea id="project-brief" name="brief" rows="2" placeholder="Optional: add titles, dimensions, event dates, links — or leave blank for Whazorz."></textarea>
+              </div>
+            </div>
+
+            <div class="fs-panel-surface">
+              <div class="field">
+                <label for="design-type">Design Type</label>
+                <div class="pill-group" id="type-pills" role="radiogroup" aria-label="Design type">
+                  <button type="button" class="choice-pill active" role="radio" aria-checked="true" data-type="poster" data-recommended="25 - 50">Poster / Flyer</button>
+                  <button type="button" class="choice-pill" role="radio" aria-checked="false" data-type="logo" data-recommended="50 - 100">Logo / Brand Mark</button>
+                  <button type="button" class="choice-pill" role="radio" aria-checked="false" data-type="banner" data-recommended="15 - 25">Banner / Visual Art</button>
+                  <button type="button" class="choice-pill" role="radio" aria-checked="false" data-type="custom" data-recommended="100+">Custom Pack</button>
+                  <button type="button" class="choice-pill artist-choice-pill" role="radio" aria-checked="false" data-type="artist" data-recommended="artist">Artist's Choice (Whazorz Recommends Format)</button>
+                </div>
+                <input type="hidden" id="design-type" name="design_type" value="Poster / Flyer" />
+              </div>
+
+              <div class="field">
+                <div class="label-split">
+                  <label for="custom-budget">Overall Budget Rate (EUR)</label>
+                  <span class="helper-hint" id="rate-hint">Typical for Poster / Flyer: €20 – €50</span>
+                </div>
+                <div class="pill-group" id="budget-pills" role="radiogroup" aria-label="Overall budget rate">
+                  <button type="button" class="choice-pill" role="radio" aria-checked="false" data-budget="15 - 25">€15 – €25</button>
+                  <button type="button" class="choice-pill active" role="radio" aria-checked="true" data-budget="25 - 50">€25 – €50</button>
+                  <button type="button" class="choice-pill" role="radio" aria-checked="false" data-budget="50 - 100">€50 – €100</button>
+                  <button type="button" class="choice-pill" role="radio" aria-checked="false" data-budget="100+">€100+</button>
+                  <button type="button" class="choice-pill artist-choice-pill" role="radio" aria-checked="false" data-budget="artist">Artist's Choice (Whazorz Quotes Scope)</button>
+                </div>
+                <input type="text" id="custom-budget" name="budget" placeholder="Or enter exact budget (e.g. €40) or choose Artist's Choice" aria-label="Custom overall budget in EUR" />
+              </div>
+
+              <ul class="commission-notes fs-terms-strip">
+                <li><span>Turnaround</span><strong>2–3 business days</strong></li>
+                <li><span>Revisions</span><strong>Up to 2 included</strong></li>
+                <li><span>Payment</span><strong>After preview approval</strong></li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- PAGE 5: Anatomical Blueprint & Dispatch -->
+        <section class="wizard-page fs-page" data-form-page="5" aria-labelledby="fs-heading-5" hidden>
+          <div class="fs-slide-header">
+            <span class="eyebrow">PAGE 05 &middot; ANATOMICAL DOSSIER</span>
+            <h1 id="fs-heading-5">Compiled Anatomical Design Blueprint</h1>
+            <p class="wizard-question-intro">
+              Every intuition from your 5-page interview has been dissected into artist production instructions below &mdash; ready to send directly to Whazorz.
+            </p>
+          </div>
+
+          <div class="fs-two-col">
+            <div class="anatomy-dossier" id="anatomy-dossier">
+              <div class="dossier-row">
+                <div>
+                  <span class="dossier-key">01 &middot; SIGNAL &amp; APPROACH</span>
+                  <strong class="dossier-val" id="dossier-identity">&mdash;</strong>
+                </div>
+                <button type="button" class="dossier-edit-btn" data-gotopage="1">Go to Page 1</button>
+              </div>
+
+              <div class="dossier-row">
+                <div>
+                  <span class="dossier-key">02 &middot; VISUAL FLOW GRAVITY</span>
+                  <strong class="dossier-val" id="dossier-flow">&mdash;</strong>
+                </div>
+                <button type="button" class="dossier-edit-btn" data-gotopage="2">Go to Page 2</button>
+              </div>
+
+              <div class="dossier-row">
+                <div>
+                  <span class="dossier-key">03 &middot; MOVEMENT CIRCUMSTANCE</span>
+                  <strong class="dossier-val" id="dossier-move">&mdash;</strong>
+                </div>
+                <button type="button" class="dossier-edit-btn" data-gotopage="3">Go to Page 3</button>
+              </div>
+
+              <div class="dossier-row">
+                <div>
+                  <span class="dossier-key">04 &middot; ANATOMICAL SPEC &amp; SCOPE</span>
+                  <strong class="dossier-val" id="dossier-anatomy">&mdash;</strong>
+                </div>
+                <button type="button" class="dossier-edit-btn" data-gotopage="4">Go to Page 4</button>
+              </div>
+            </div>
+
+            <div class="fs-panel-surface fs-dispatch-column">
+              <div class="dossier-directive">
+                <span class="dossier-key">SYNTHESIZED BRIEF FOR ARTIST</span>
+                <p id="anatomy-narrative"></p>
+              </div>
+
+              <button type="submit" class="submit-btn" id="submit-btn">
+                Send Anatomical Brief to whazorz.design@gmail.com &rarr;
+              </button>
+
+              <p class="form-subnote">
+                Opens your email draft addressed to <a href="mailto:whazorz.design@gmail.com">whazorz.design@gmail.com</a> with your complete anatomical profile pre-filled.
+              </p>
+
+              <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Error feedback outside page 5 when jumping cleanly to missing Page 1 fields -->
+        <div class="form-feedback fs-global-feedback" id="form-error-banner" role="alert" hidden></div>
+      </form>
+    </main>
+
+    <!-- Bottom Pinned Gotopage Stepper & Navigation -->
+    <footer class="fs-bottombar">
+      <div class="wizard-progress-track fs-progress-track" aria-hidden="true">
+        <div class="wizard-progress-fill" id="wizard-progress-fill"></div>
+      </div>
+
+      <div class="fs-controls-row">
+        <button type="button" class="wizard-prev-btn fs-footer-btn" id="fs-prev-btn">&larr; Previous</button>
+
+        <nav class="wizard-gotopage-nav fs-gotopage-nav" id="wizard-gotopage-nav" aria-label="Go to interview page">
+          <button type="button" class="gotopage-tab is-active" data-gotopage="1" aria-current="step">
+            <span class="gotopage-num">01</span>
+            <span class="gotopage-label">Identity</span>
+          </button>
+          <button type="button" class="gotopage-tab" data-gotopage="2">
+            <span class="gotopage-num">02</span>
+            <span class="gotopage-label">Visual Flow</span>
+          </button>
+          <button type="button" class="gotopage-tab" data-gotopage="3">
+            <span class="gotopage-num">03</span>
+            <span class="gotopage-label">What Moves</span>
+          </button>
+          <button type="button" class="gotopage-tab" data-gotopage="4">
+            <span class="gotopage-num">04</span>
+            <span class="gotopage-label">Anatomy</span>
+          </button>
+          <button type="button" class="gotopage-tab" data-gotopage="5">
+            <span class="gotopage-num">05</span>
+            <span class="gotopage-label">Send Brief</span>
+          </button>
+        </nav>
+
+        <button type="button" class="wizard-next-btn fs-footer-btn" id="fs-next-btn">Next: Page 2 &rarr;</button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js?v=34"></script>
+  <script src="mist-layer.js?v=34"></script>
+</body>
+</html>

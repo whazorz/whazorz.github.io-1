@@ -3,59 +3,112 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WHAZORZ GRAPHICS — Black Portfolio &amp; Visual Design</title>
+  <title>Whazorz Visual Identity &amp; Visual Design Portfolio</title>
   <meta name="description" content="Whazorz Graphics portfolio — graphic design, posters, brand marks, and custom visual artwork. Request a design directly via whazorz.design@gmail.com." />
   <link rel="icon" href="logo.png" type="image/png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=34" />
 </head>
 <body>
 
+  <div class="site-bg-scene" aria-hidden="true"></div>
+  <div class="site-mist-layer" aria-hidden="true"></div>
+
   <main id="top">
 
-    <!-- Centered Logo Showcase (No Top Menu Bar) -->
+    <!-- S-Flow Hero Showcase (Upper-Left Intro + Grungy W Behind Smoke) -->
     <section class="hero-stage" aria-labelledby="brand-heading">
       <div class="hero-glow" aria-hidden="true"></div>
-      <div class="container hero-centerpiece">
-        <div class="center-logo-frame">
-          <img src="logo.png" alt="Whazorz Graphics" class="hero-logo-img" />
+      <div class="container hero-s-container">
+        <div class="hero-centerpiece s-bend-left">
+          <span class="eyebrow">WHAZORZ GRAPHICS &middot; EST. 2012</span>
+          <h1 id="brand-heading">Hand Crafted Visual Designs</h1>
+          <p class="hero-subtitle">Posters, brand marks &amp; custom digital visuals — built on glossiness &amp; glow blur and fantanous fonts that are merged with time around design field.
+          Many clients have been satisfied and many work has been done already years 2012-2018 in a field of training the ability to of researching the design field.
+          </p>
+          <div class="hero-actions">
+            <a href="#gallery" class="hero-btn primary">Explore Gallery &darr;</a>
+            <a href="request.html" class="hero-btn">Smolder Your Own Design</a>
+          </div>
         </div>
-        <span class="eyebrow">WHAZORZ GRAPHICS &middot; EST. 2012</span>
-        <h1 id="brand-heading">Visual Design &amp; Graphic Art</h1>
-        <p class="hero-subtitle">Posters, brand marks &amp; custom digital visuals — built on contrast, atmosphere, and precision.</p>
-        <div class="hero-actions">
-          <a href="#gallery" class="hero-btn primary">Explore Gallery &darr;</a>
-          <a href="#request-form-card" class="hero-btn">Request a Design</a>
+        <div class="hero-w-anchor" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- Curated Best Works Showcase + Full Portfolio Archive (S-Flow Bends) -->
+    <section class="gallery-section" id="gallery" aria-label="Portfolio Showcase">
+      <div class="container gallery-s-flow">
+        <div class="showcase-intro s-bend-right">
+          <div>
+            <span class="eyebrow">PORTFOLIO SHOWCASE</span>
+            <h2 class="showcase-heading">Best Works &amp; Selected Archive</h2>
+            <p class="showcase-lead">A curated showcase of the standout posters, 3D visuals, and brand identities I have crafted across 2012–2026.</p>
+          </div>
+          <div class="pill-group showcase-filters" id="gallery-filters" role="tablist" aria-label="Filter portfolio works">
+            <button type="button" class="choice-pill active" role="tab" aria-selected="true" data-filter="all">All Works <span class="filter-count" data-count-for="all"></span></button>
+            <button type="button" class="choice-pill" role="tab" aria-selected="false" data-filter="best">Best Works <span class="filter-count" data-count-for="best"></span></button>
+            <button type="button" class="choice-pill" role="tab" aria-selected="false" data-filter="poster">Posters <span class="filter-count" data-count-for="poster"></span></button>
+            <button type="button" class="choice-pill" role="tab" aria-selected="false" data-filter="brand">Logos &amp; 3D <span class="filter-count" data-count-for="brand"></span></button>
+          </div>
+        </div>
+
+        <div class="best-works-block s-bend-right" id="best-works-block">
+          <div class="gallery-rule">
+            <span class="rule-label">BEST WORKS &middot; FEATURED SHOWCASE</span>
+            <span class="rule-count" id="best-works-count">LOADING&hellip;</span>
+          </div>
+          <div class="best-works-masonry" id="best-works-grid" aria-live="polite"></div>
+        </div>
+
+        <div class="archive-works-block s-bend-left" id="archive-works-block">
+          <div class="gallery-rule">
+            <span class="rule-label" id="archive-rule-label">MORE SELECTED WORKS</span>
+            <span class="rule-count" id="gallery-count">LOADING FOLDER&hellip;</span>
+          </div>
+          <div class="gallery-masonry" id="portfolio-gallery" aria-live="polite"></div>
         </div>
       </div>
     </section>
 
-    <!-- Front-Page Folder-Loaded Gallery -->
-    <section class="gallery-section" id="gallery" aria-label="Portfolio Gallery">
+    <!-- Style Flow Picker + Overall Budget Rates + Fullscreen Studio Launchpad -->
+    <section class="request-section" id="request" aria-labelledby="style-flow-heading">
+
+      <!-- Picture Style Chooser: Design Flow That Moves People (Right S-Bend) -->
       <div class="container">
-        <div class="gallery-rule">
-          <span class="rule-label">SELECTED WORKS</span>
-          <span class="rule-count" id="gallery-count">LOADING FOLDER&hellip;</span>
+        <div class="style-flow-block s-bend-right" id="style-flow-section" aria-labelledby="style-flow-heading">
+          <div class="style-flow-header">
+            <div>
+              <span class="eyebrow">DESIGN FLOW &middot; WHAT MOVES PEOPLE</span>
+              <h2 id="style-flow-heading">Choose a Picture Style That Moves You</h2>
+              <p class="style-flow-lead">
+                Pick an artwork style below to lock its Design Flow, then enter the fullscreen 5-page <strong>Smolder Your Own Design</strong> studio.
+              </p>
+            </div>
+            <a href="request.html" class="hero-btn style-jump-btn" id="jump-to-smolder-btn">Open Fullscreen Form &rarr;</a>
+          </div>
+
+          <div class="style-flow-grid" id="style-flow-grid" role="group" aria-label="Choose picture style for design flow"></div>
+
+          <div class="style-flow-status" id="style-flow-status" aria-live="polite">
+            <span class="style-flow-status-dot" aria-hidden="true"></span>
+            <span id="style-flow-status-text">Select a picture style above to lock its Design Flow before entering <strong>Smolder Your Own Design</strong>.</span>
+            <a href="request.html?page=3" class="clear-style-btn style-gotopage-btn" id="style-gotopage-btn" hidden>Start on Page 3 &rarr;</a>
+          </div>
         </div>
-
-        <div class="gallery-masonry" id="portfolio-gallery" aria-live="polite"></div>
       </div>
-    </section>
 
-    <!-- Overall Budget Rates + Contact / Design Request Form -->
-    <section class="request-section" id="request" aria-labelledby="request-heading">
       <div class="container request-layout">
 
-        <!-- Left: Overall Budget Rate Guide & Terms -->
-        <div class="rates-panel">
+        <!-- Upper-Right Bend: Overall Budget Rate Guide & Terms -->
+        <div class="rates-panel s-bend-right">
           <span class="eyebrow">COMMISSION GUIDE</span>
           <h2 id="request-heading">Overall Budget Rates</h2>
           <p class="section-lead">
-            Clear starting budget ranges in EUR depending on project scope and detail. Final cost is confirmed before production begins.
+            Clear starting budget ranges in EUR depending on project scope and detail. Click any tier to jump straight into the fullscreen interview with that scope pre-selected.
           </p>
 
           <div class="rate-list" role="list">
@@ -109,69 +162,47 @@
           </div>
         </div>
 
-        <!-- Right: Contact & Design Request Form -->
-        <div class="form-panel" id="request-form-card">
+        <!-- Lower-Left Bend: Dedicated Fullscreen Interview Launchpad -->
+        <div class="form-panel launch-panel s-bend-left" id="smolder-launch-card">
           <div class="form-header">
             <div>
-              <span class="eyebrow">START A PROJECT</span>
-              <h2>Request a Design</h2>
+              <span class="eyebrow">DEDICATED 5-PAGE EXPERIENCE</span>
+              <h2 id="launch-heading">Smolder Your Own Design</h2>
             </div>
-            <span class="budget-readout" id="live-budget-badge">Budget: €25 – €50</span>
+            <span class="page-readout">Fullscreen Studio</span>
           </div>
 
-          <form id="contact-form" action="mailto:whazorz.design@gmail.com" method="post" enctype="text/plain" novalidate>
-            <div class="field-row">
-              <div class="field">
-                <label for="client-name">Your Name</label>
-                <input type="text" id="client-name" name="name" required placeholder="Studio Name" autocomplete="name" />
-              </div>
-              <div class="field">
-                <label for="client-email">Your Email</label>
-                <input type="email" id="client-email" name="email" required placeholder="you@example.com" autocomplete="email" />
-              </div>
-            </div>
+          <p class="launch-lead">
+            The interactive brief lives on its own fullscreen canvas so you can move comfortably slide by slide &mdash; capturing your picture flow, emotional rhythm, and structural anatomy without facing a blank direct-message box.
+          </p>
 
-            <div class="field">
-              <label for="design-type">Design Type</label>
-              <div class="pill-group" id="type-pills" role="radiogroup" aria-label="Design type">
-                <button type="button" class="choice-pill active" data-type="poster" data-recommended="25 - 50">Poster / Flyer</button>
-                <button type="button" class="choice-pill" data-type="logo" data-recommended="50 - 100">Logo / Brand Mark</button>
-                <button type="button" class="choice-pill" data-type="banner" data-recommended="15 - 25">Banner / Visual Art</button>
-                <button type="button" class="choice-pill" data-type="custom" data-recommended="100+">Custom Pack</button>
-              </div>
-              <input type="hidden" id="design-type" name="design_type" value="Poster / Flyer" />
+          <div class="launch-quick-pages" aria-label="Jump directly to interview page">
+            <span class="launch-quick-label">Jump Directly to Page</span>
+            <div class="pill-group launch-page-pills">
+              <a href="request.html?page=1" class="choice-pill launch-page-link" data-launch-page="1">01 &middot; Identity</a>
+              <a href="request.html?page=2" class="choice-pill launch-page-link" data-launch-page="2">02 &middot; Visual Flow</a>
+              <a href="request.html?page=3" class="choice-pill launch-page-link" data-launch-page="3">03 &middot; What Moves</a>
+              <a href="request.html?page=4" class="choice-pill launch-page-link" data-launch-page="4">04 &middot; Anatomy</a>
+              <a href="request.html?page=5" class="choice-pill launch-page-link" data-launch-page="5">05 &middot; Send Brief</a>
             </div>
+          </div>
 
-            <div class="field">
-              <div class="label-split">
-                <label for="custom-budget">Overall Budget Rate (EUR)</label>
-                <span class="helper-hint" id="rate-hint">Typical for Poster / Flyer: €20 – €50</span>
-              </div>
-              <div class="pill-group" id="budget-pills" role="radiogroup" aria-label="Overall budget rate">
-                <button type="button" class="choice-pill" data-budget="15 - 25">€15 – €25</button>
-                <button type="button" class="choice-pill active" data-budget="25 - 50">€25 – €50</button>
-                <button type="button" class="choice-pill" data-budget="50 - 100">€50 – €100</button>
-                <button type="button" class="choice-pill" data-budget="100+">€100+</button>
-              </div>
-              <input type="text" id="custom-budget" name="budget" placeholder="Or enter exact overall budget (e.g. €40)" aria-label="Custom overall budget in EUR" />
+          <div class="launch-active-flow" id="launch-active-flow" hidden>
+            <img id="launch-flow-img" src="" alt="" />
+            <div>
+              <span class="direct-label">LOCKED STYLE FLOW</span>
+              <strong id="launch-flow-name"></strong>
             </div>
+          </div>
 
-            <div class="field">
-              <label for="project-brief">Project Brief &amp; References</label>
-              <textarea id="project-brief" name="brief" rows="4" required placeholder="Describe what you need: format/dimensions, text or dates, color mood, and links to any inspiration."></textarea>
-            </div>
-
-            <div class="form-footer">
-              <button type="submit" class="submit-btn" id="submit-btn">
-                Send Request to whazorz.design@gmail.com &rarr;
-              </button>
-              <p class="form-subnote">
-                Opens your email draft addressed to <a href="mailto:whazorz.design@gmail.com">whazorz.design@gmail.com</a> with your selected budget rate and brief pre-filled.
-              </p>
-            </div>
-
-            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
-          </form>
+          <div class="form-footer">
+            <a href="request.html" class="submit-btn launch-cta-btn" id="open-fullscreen-form-btn">
+              Start Fullscreen Design Interview &rarr;
+            </a>
+            <p class="form-subnote">
+              Compiles your emotional &amp; visual anatomy into a structured brief for <a href="mailto:whazorz.design@gmail.com">whazorz.design@gmail.com</a>.
+            </p>
+          </div>
         </div>
 
       </div>
@@ -202,6 +233,7 @@
       <div class="lightbox-bar">
         <div class="lightbox-meta">
           <span class="lightbox-index" id="lightbox-index">01 / 11</span>
+          <span class="lightbox-title" id="lightbox-title"></span>
         </div>
         <div class="lightbox-controls">
           <button type="button" class="lb-btn" id="lb-request" title="Request a similar design">Request Similar &rarr;</button>
@@ -216,6 +248,7 @@
     </div>
   </div>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=34"></script>
+  <script src="mist-layer.js?v=34"></script>
 </body>
 </html>
